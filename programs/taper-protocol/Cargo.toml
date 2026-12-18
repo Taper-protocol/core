@@ -28,11 +28,16 @@ solana-security-txt = "1.1.1"
 
 [dev-dependencies]
 litesvm = "0.10.0"
-solana-message = "3.0.1"
-solana-transaction = "3.0.2"
-solana-signer = "3.0.0"
-solana-keypair = "3.0.1"
-
+solana-keypair = "3.1.2"
+solana-signer = "3.0.1"
+solana-message = "3.1.0"
+solana-instruction = "3.5.1"
+solana-pubkey = { version = "3.0.0", features = ["curve25519"] }
+solana-system-interface = { version = "2.0.0", features = ["bincode"] }
+spl-token-2022-interface = "2.1.0"
+spl-associated-token-account-interface = "2.0.0"
+base64 = "0.22"
+solana-transaction = "3.1.0"
 
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }
