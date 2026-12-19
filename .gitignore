@@ -21,3 +21,6 @@ build/
 Thumbs.db
 .vscode/
 .idea/
+.env
+scripts/node_modules/
+*:Zone.Identifier
